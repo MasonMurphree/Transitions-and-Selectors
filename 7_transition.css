@@ -1,0 +1,112 @@
+nav {
+    height: 100%;
+    /* Full-height: remove this if you want "auto" height */
+    width: 15%;
+    /* Set the width of the sidebar */
+    position: fixed;
+    /* Fixed Sidebar (stay in place on scroll) */
+    z-index: 2;
+    /* Stay on top */
+    top: 0;
+    /* Stay at the top */
+    left: 0;
+    background-color: black;
+    /* Black */
+    overflow-x: hidden;
+    /* Disable horizontal scroll */
+
+}
+
+#menuItems button {
+    display: flex;
+    flex-direction: column;
+    background-color: blue;
+    text-align: center;
+    color: white;
+    width: 100%;
+    padding: 20px 40px;
+}
+
+/* Hide dropdown by default */
+#jumpMenu {
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: darkgoldenrod;
+}
+
+#jumpMenu li :hover {
+    color: black;
+    background: blue;
+}
+
+/* Style dropdown links */
+#jumpMenu li a {
+    display: block;
+    padding: 8px;
+    color: blue;
+    text-align: center;
+    text-decoration: none;
+}
+
+#recentArticles:hover+#jumpMenu,
+#jumpMenu:hover {
+    display: block;
+}
+
+#menuItems button:hover {
+    background-color: darkgoldenrod;
+}
+
+main {
+    margin-left: 15%;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    margin-left: -2%;
+    padding: 10px;
+    font-size: 20px;
+
+    position: sticky;
+    background-color: red;
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+article p:first-of-type::first-letter {
+    font-size: 36px;
+    font-family: 'Times New Roman';
+}
+
+article {
+    width: 14%;
+    font-size: 13px;
+    padding: 30px;
+    color: gray;
+    transition: all 2s;
+}
+
+article:hover {
+
+    width: 20%;
+    font-size: 20px;
+    color: black;
+}
+
+article p a::after {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-image: url("arrow.png");
+    background-size: contain;
+
+}
